@@ -1,0 +1,52 @@
+[
+  {
+    "que": "Which chemical element has the symbol 'K'?",
+    "options": ["a)Krypton", "b)Potassium", "c)Copper", "d)Phosphorus"],
+    "answer": "b"
+  },
+  {
+    "que": "In which year did the Titanic sink?",
+    "options": ["a)1905", "b)1912", "c)1920", "d)1935"],
+    "answer": "b"
+  },
+  {
+    "que": "Which country is home to the Kangaroo?",
+    "options": ["a)South Africa", "b)Austria", "c)New Zealand", "d)Australia"],
+    "answer": "d"
+  },
+  {
+    "que": "What is the hardest natural substance on Earth?",
+    "options": ["a)Gold", "b)Iron", "c)Diamond", "d)Quartz"],
+    "answer": "c"
+  },
+  {
+    "que": "Which organ in the human body produces insulin?",
+    "options": ["a)Liver", "b)Pancreas", "c)Kidney", "d)Gallbladder"],
+    "answer": "b"
+  },
+  {
+    "que": "Who painted the famous 'Starry Night'?",
+    "options": ["a)Pablo Picasso", "b)Claude Monet", "c)Vincent van Gogh", "d)Leonardo da Vinci"],
+    "answer": "c"
+  },
+  {
+    "que": "What is the capital city of Australia?",
+    "options": ["a)Sydney", "b)Melbourne", "c)Brisbane", "d)Canberra"],
+    "answer": "d"
+  },
+  {
+    "que": "Which gas makes up the majority of Earth's atmosphere?",
+    "options": ["a)Oxygen", "b)Nitrogen", "c)Carbon Dioxide", "d)Hydrogen"],
+    "answer": "b"
+  },
+  {
+    "que": "How many bones are there in an adult human body?",
+    "options": ["a)186", "b)206", "c)216", "d)296"],
+    "answer": "b"
+  },
+  {
+    "que": "Which is the smallest country in the world by land area?",
+    "options": ["a)Monaco", "b)Malta", "c)Vatican City", "d)San Marino"],
+    "answer": "c"
+  }
+]

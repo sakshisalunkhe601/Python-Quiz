@@ -1,0 +1,52 @@
+[
+  {
+    "que": "In the Mahabharata, what is the name of the divine bow used by Arjuna, which was originally created by Brahma?",
+    "options": ["a)Pinaka", "b)Gandiva", "c)Vijaya", "d)Sharanga"],
+    "answer": "b"
+  },
+  {
+    "que": "Which French mathematician's 'Last Theorem' remained unproven for over 350 years until Andrew Wiles published a proof in 1995?",
+    "options": ["a)Blaise Pascal", "b)Pierre de Fermat", "c)René Descartes", "d)Joseph-Louis Lagrange"],
+    "answer": "b"
+  },
+  {
+    "que": "According to Hindu mythology, which sage cursed the moon to wane because he favored Rohini over his other 26 daughters?",
+    "options": ["a)Daksha", "b)Durvasa", "c)Vishwamitra", "d)Bhrigu"],
+    "answer": "a"
+  },
+  {
+    "que": "What is the name of the theoretical boundary surrounding a black hole beyond which the escape velocity exceeds the speed of light?",
+    "options": ["a)Ergosphere", "b)Singularity", "c)Photon Sphere", "d)Event Horizon"],
+    "answer": "d"
+  },
+  {
+    "que": "In the Ramayana, who was the king of the bear army that helped Rama build the bridge to Lanka?",
+    "options": ["a)Jambavan", "b)Sugriva", "c)Vali", "d)Angada"],
+    "answer": "a"
+  },
+  {
+    "que": "Which 1648 peace treaty effectively ended the Thirty Years' War in Europe and established the concept of state sovereignty?",
+    "options": ["a)Treaty of Utrecht", "b)Peace of Westphalia", "c)Treaty of Versailles", "d)Peace of Augsburg"],
+    "answer": "b"
+  },
+  {
+    "que": "In the Puranas, which elephant serves as the mount (vahana) of the god Indra and emerged during the churning of the ocean?",
+    "options": ["a)Ganesha", "b)Airavata", "c)Uchchaihshravas", "d)Diggaja"],
+    "answer": "b"
+  },
+  {
+    "que": "Which cryptographic principle states that a cryptosystem should be secure even if everything about the system, except the key, is public knowledge?",
+    "options": ["a)Kerckhoffs's principle", "b)Shannon's maxim", "c)Diffie-Hellman property", "d)Enigma rule"],
+    "answer": "a"
+  },
+  {
+    "que": "What was the name of the mythical bird-like creature that served as the vehicle of Lord Vishnu?",
+    "options": ["a)Jatayu", "b)Sampati", "c)Garuda", "d)Hamsa"],
+    "answer": "c"
+  },
+  {
+    "que": "Which fundamental constant relates the energy of a photon to its frequency and has a value of approximately 6.626 x 10^-34 Joule-seconds?",
+    "options": ["a)Boltzmann constant", "b)Planck constant", "c)Avogadro constant", "d)Gravitational constant"],
+    "answer": "b"
+  }
+]

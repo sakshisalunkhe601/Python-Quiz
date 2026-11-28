@@ -1,0 +1,52 @@
+[
+  {
+    "que": "Which European capital city is built on 14 islands connected by more than 50 bridges?",
+    "options": ["a)Amsterdam", "b)Venice", "c)Stockholm", "d)Copenhagen"],
+    "answer": "c"
+  },
+  {
+    "que": "What is the only country in the world that has a non-quadrilateral national flag?",
+    "options": ["a)Nepal", "b)Bhutan", "c)Switzerland", "d)Vatican City"],
+    "answer": "a"
+  },
+  {
+    "que": "Which subatomic particle was discovered by James Chadwick in 1932?",
+    "options": ["a)Electron", "b)Proton", "c)Neutron", "d)Positron"],
+    "answer": "c"
+  },
+  {
+    "que": "In public key cryptography, which mathematical concept forms the basis of the RSA encryption algorithm?",
+    "options": ["a)Prime factorization", "b)Discrete logarithms", "c)Elliptic curves", "d)Matrix multiplication"],
+    "answer": "a"
+  },
+  {
+    "que": "Which classic novel opens with the line: 'Call me Ishmael.'?",
+    "options": ["a)Moby-Dick", "b)The Great Gatsby", "c)Don Quixote", "d)Ulysses"],
+    "answer": "a"
+  },
+  {
+    "que": "What is the name of the deepest known point in the Earth's oceans?",
+    "options": ["a)Java Trench", "b)Challenger Deep", "c)Puerto Rico Trench", "d)Sunda Deep"],
+    "answer": "b"
+  },
+  {
+    "que": "Which historical empire was ruled by the Hammurabi dynasty and is famous for its early code of law?",
+    "options": ["a)Assyrian Empire", "b)Babylonian Empire", "c)Persian Empire", "d)Ottoman Empire"],
+    "answer": "b"
+  },
+  {
+    "que": "What is the term for the minimum speed an object must reach to break free from a planet's gravitational pull?",
+    "options": ["a)Terminal velocity", "b)Orbital velocity", "c)Escape velocity", "d)Mach speed"],
+    "answer": "c"
+  },
+  {
+    "que": "Which bone is the smallest bone in the entire human body?",
+    "options": ["a)Stapes", "b)Incus", "c)Malleus", "d)Phalanx"],
+    "answer": "a"
+  },
+  {
+    "que": "Who is considered the author of 'The History of the Peloponnesian War'?",
+    "options": ["a)Herodotus", "b)Thucydides", "c)Socrates", "d)Plutarch"],
+    "answer": "b"
+  }
+]

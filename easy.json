@@ -1,0 +1,52 @@
+[
+  {
+    "que": "How many days are there in a normal year?",
+    "options": ["a)360", "b)364", "c)365", "d)366"],
+    "answer": "c"
+  },
+  {
+    "que": "What is the color of an emerald?",
+    "options": ["a)Blue", "b)Red", "c)Green", "d)Yellow"],
+    "answer": "c"
+  },
+  {
+    "que": "Which planet is known as the Red Planet?",
+    "options": ["a)Earth", "b)Mars", "c)Jupiter", "d)Saturn"],
+    "answer": "b"
+  },
+  {
+    "que": "How many colors are there in a rainbow?",
+    "options": ["a)5", "b)6", "c)7", "d)8"],
+    "answer": "c"
+  },
+  {
+    "que": "What is the capital city of France?",
+    "options": ["a)London", "b)Rome", "c)Berlin", "d)Paris"],
+    "answer": "d"
+  },
+  {
+    "options": ["a)Ostrich", "b)Penguin", "c)Eagle", "d)Hummingbird"],
+    "que": "Which is the largest bird in the world?",
+    "answer": "a"
+  },
+  {
+    "que": "What do bees make?",
+    "options": ["a)Milk", "b)Honey", "c)Water", "d)Juice"],
+    "answer": "b"
+  },
+  {
+    "que": "How many legs does a spider have?",
+    "options": ["a)6", "b)8", "c)10", "d)12"],
+    "answer": "b"
+  },
+  {
+    "que": "Which is the largest ocean on Earth?",
+    "options": ["a)Atlantic Ocean", "b)Indian Ocean", "c)Arctic Ocean", "d)Pacific Ocean"],
+    "answer": "d"
+  },
+  {
+    "que": "Who was the first man to walk on the moon?",
+    "options": ["a)Neil Armstrong", "b)Buzz Aldrin", "c)Yuri Gagarin", "d)John Glenn"],
+    "answer": "a"
+  }
+]
