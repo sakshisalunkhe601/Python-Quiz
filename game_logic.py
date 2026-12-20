@@ -1,4 +1,4 @@
-""" import random
+import random
 import json
 
 class welcome:
@@ -65,7 +65,7 @@ class gameEnd:
         self.game_over = game_over
         print(f"Game Over! Your final score is: {self.score}")
 
-        total_score = 0 """
+        total_score = 0 
 
 
 
